@@ -1,6 +1,4 @@
 ﻿# AIエージェント × SQLite デモ
-@"
-# AIエージェント × SQLite デモ
 
 Tool useで自律的にDBを調査して回答するAIエージェントのPoC。
 
