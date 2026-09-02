@@ -228,7 +228,7 @@ def main():
     with st.sidebar:
         st.header("⚙️ 設定")
         model_choice = st.radio("モデル", ["Haiku（低コスト）", "Sonnet（高精度）"], index=0)
-        model_map = {"Haiku（低コスト）": "claude-haiku-4-5-20251001", "Sonnet（高精度）": "claude-sonnet-4-6"}
+        model_map = {"Haiku（低コスト）": "claude-haiku-4-5", "Sonnet（高精度）": "claude-sonnet-5"}
         model_id = model_map[model_choice]
         model_short = "haiku" if "haiku" in model_id else "sonnet"
 
